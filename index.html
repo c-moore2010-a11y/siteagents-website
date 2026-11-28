@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site Agent</title>
+<meta name="description" content="Site Agent is the AI assistant for contracts managers, PMs and site teams. RAMS, quotes, cost to complete, drawing takeoffs and site reports from your phone.">
+<link rel="icon" href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCABgAGADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDwFFGKnVBjt1pFGFzzwK2n0uzt5jDPqyJIuNyiBzjIz1H1r9MikfBtmWqdPwp+we3fvWmtjpmMnW1/8BpKVrPTB/zG07/8uslaqxm7mWUAHbrTCF9u3etNrPTP+g4nX/n1kp39laf/AGd9s/t6PYJRDj7LJnON1JyRSi2YzBeenfvUTqCO3X19q1Gs9L5/4nq9/wDl1kpjWel/9B1Ov/PrJWbki1FmM6j2/OqsiDn8e9bxstLP/MdTt/y6yVBLYaXz/wAT1O//AC6yVhOxrG5z0ijHbrVSRR7V0iaTY3VylvBrSNJI2FU27jJx61z0gyM89K5JnVE6kD92eOx7VuaquPENznYOV++uR9xaxR/qzz2PetjXTjX7nn+Je/8AsLXrR3PMexXLLx89r2/5Zn/Co2Yc/Pa9/wDlmf8ACq5bpz6d6jZuvPr3ptiRLJLgkBITz1EftVjP/FInj/l+Xt/0zNZ+WY7VyTnoOe1dHYeFvE+qeE0XTvD+p3HmX6hGS3cK2YyOGIA/WuXEYinQjz1ZKK7tpL8Too0p1JcsE2/LU5jzCpPyqev3lzSNOcf6qHr/AM8xWpqvhPxVoqSyar4d1S0jjYo8ktu+xSOoLAY/WsMv8uQ2QT1BqKdenWjz0pKS7p3/ACKlSnTfLNNPz0Hmc8fuoe3/ACyFRtOef3UPf/lmKjLe/p3qNm68+vem2NIv6P8AP4osjtUfveirgfdNc9IPkHHYdq6DQTnxPYjP/Lb1/wBk1z7n5Bz2Heuae5vA6of6s9ehrX18/wDFQ3PX7y/+gLWKD+7PHY9q1vEDD/hIrrp95e3+wtekmcDRnE/Xt6V1nw98Bah498SCyt/MS1RgJZFA3Enoi+59ew5rjiw46du1fWH7O9lBonwzj1udAtxeyP5WRyFL43fjjH0HvXg8R53TyjBvETerdl5t/wBXPVybLJZhiFSitFq/Q9G8H/Bbwl4O02KWTTLa5vAN26VQ6ofbP3j/ALR/DFWPF0q+bpcIPH21MD6A1r33iNDGRvHSvNvGfi7R9Ju9Kvtc1W10+0S7yZbmQIvCn1r+cOIM6lmda3M5ye3X7l/kfr+VZZHBwvZRSOm0i62XWrwk/L9sbK9jkDtXmXxO+Cvh3xTp9xqvhyCDR9bUGTMKhILk+kijhSf74/HNdJ4d8T6Lr13q1/oOrWmo2j3WVmtpA6nKj0rdN2CCCeDxXiYXO8Zk+LdTDzcJLdd/JrqvJnoYjK8Pj6PLVipJ/wBaM+DdRsb3StVn03UbaW2u7d/LlhkADIw7f/X7jmqTMOfvd/Svoj47+D4dS8Lw+M7GIC9sMQXu0cyQ7sKx90JAz/dPtXzkzDJ6d+1f01wzxDSz3ARxdPSW0l2kt/ls15M/HM4ymeWYl0JardPun/Vn5mp4fP8AxVNh97/Xf+ymsFz8g69BW14eYf8ACV2HT/Xen+yawXPyDjsO1e1NnnxR0wf92eex710+ua9q8eu3CR6lcKqlAAG6Dy1rkg/7s9ehrY118+Ibrr95f/QFrvTTepxWsT22s6/e38FnDqtz5k8iRL8/dmAHb3r6mS5+w2VpYwSMI4ikY56hRjP6V82+BdB1O68WaZqn2OQWME6ytM+FBC88Z5POOle4zX37yDJ/5af0r8B8WsxhicXQwlGaagpN2d7SbtZ26pL8T9a8P8BOlh6uIqxacmkrrotbryd/wOsbUWb7zk/U18t/GCex1f8Aab03TfHGo31l4dQWyxvbwiXEbMN5wWUAE5DMMkDsele/fbvcVjav4O8MeP8AW9L03xJpy3UfmFQ6sUkQEc4YcivzzhzH08txftqqbTi1dbq/VX6n1+cYKeLw/s6bs009dn5M8a+D89jpH7Tepab4H1G+vfDri5WR7iERZjVjsOAzAgHAVjgkdh0r6j+3f7VcJp3gzwv8Ptf1TS/DOmraxCQKXZjJI4A7seTWt9u9xT4lxtPMcZ7WmnZJK73dursGS4OWFw3JN6tt6bK/RGw0kd7Y3lhK2I5i8TEdgwxn9c18g32teIrDUbmxm1e6EtvK8L/P3Vip7e1fUEN9+8nwf+Wn9K+eviP4Y1mz8X6rrX9nynTri4aZJ48MqhsH5scrznrX3fhVmEMNia+FqySU0mru12tLLzaf4HyvHeBlVoUq9OLbi2nZdH38lb8TL0HxFrcnieySTVbllaXBBfqNp9q493/d9ew71taAwHimw+9/rvb+6awHb5B16D0r9xmz8xijoQ/7s/Q9q2NblA8RXJwD8y8EdfkWud8z92eex71ra3JnX7nn+Je/+wtdamcrieq6B8RfDEkccN5c/YJQoBSRTtH0I7V3dhfeFNV8sxeIbPIbcAtygP5NXyncWMdw24t+tVTpcqZ8q5dfo5r8mzLwwoVZueFqON+j1/4J+h4PjutCCjXgm+60/wCAfcFn4W0y9AMOtE5/uNG/8jW5pvw+EGp29/ba1IJYW3Jut1YZ9xmvgQRarEf3d9IOfUf4VfWXxAmgG5XUpRi5Ef3v9jNeA/CzFxeldNf4f+Cel/r1RmrcjX3H3xqXw1W81CfVLvXpTNOdzhLZVX8Pmrn7zwdpNiCZtdYAf32jT+Zr4akv/ELghtUlP/AqqyDVZf8AWX8h59RWy8MsQ3eVRfczNca04qyT/A+xNQu/B2jmQz+JLMEndh7tCfyXmvPfE3xS8I2lvLBY3H9pSlSoiiU7G9iT2/CvAtW0uWO7hWS4dg1tC+C5/iQGqUdokJyD6969XA+G+HpzU8RUcl2Wn/BOTE8a1pRcaMUn3ev/AADf0OTPiuyYKAPOzgDp8prBZvkH0HatTQ5MeJ7HB/5bev8AsmsNpPkHPYd6/SpyPiYxN0SZQjJ5BraurrR7y8e6e4v42cglVhQgYUDru9q5pZBipBIPXvXQpmDibynQ8jN5qPb/AJd0/wDi6d/xIv8An91Lv/y7R/8AxdYIkHHPpQZBzz61fOTyG9/xIMf8f2p9f+faP/4urH2rw7/YRsPteq7jcifd9mjxjZtx9+uZMox17/0phlHHTt2pOY1E22Hh7n/TtU7/APLtH/8AF1E48P4/4/tU6/8APtH/APF1itKOenftUTSfTr6e1ZuZaidFqV14evLiKVbvVFCQRRc20fVFC5+/7VmSDQef9N1Pv/y7R/8AxdZTSD27dqheQc9O/asZTNoxNq1udEsdRhu0udRkMT7gpgQZOPXfXPM2Fxz0oZx7daru4x2rmlM2jE//2Q==">
+<link rel="apple-touch-icon" href="data:image/jpeg;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a trade website, confident and plain-spoken, like a good site foreman
+   IDEA a construction drawing sheet: blueprint field, ruled title block, red markup pins
+   PICTURE a blueprint floor plan with coloured wall types and photo pins, takeoff readout beside it
+   COLOUR blueprint blue field, white, hi-vis yellow for the one action, markup red for pins
+   TYPE Archivo 800 for headings + Inter for text
+   LAYOUT title across the top of the blue band, drawing full width beneath; phone: title, drawing, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1222);--ink:light-dark(#0f1420,#eef1f8);--soft:light-dark(#4a5368,#a9b2c6);--line:light-dark(#dfe3ec,#273049);--panel:light-dark(#f3f5fa,#131b30);--blue:#17478a;--blue2:#0e2f60;--hv:#fbbf3c;--red:#e23d28}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(36px,5.6vw,60px);font-weight:800}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:800}
+h3{font-size:19px;font-weight:700;line-height:1.25}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:600;text-decoration:none;white-space:nowrap;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--hv);outline-offset:3px}
+.go{background:var(--hv);color:#0f1420}
+.ghost{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.ghost2{border:1.5px solid var(--line);color:var(--ink)}
+nav{position:sticky;top:0;z-index:10;background:var(--blue2);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:12px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;font:800 20px Archivo,sans-serif;text-decoration:none;letter-spacing:-.01em}
+.links{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
+.links a{text-decoration:none;opacity:.88;font-weight:500}
+.links a:hover{opacity:1;text-decoration:underline}
+nav .btn{min-height:40px;padding:0 16px}
+.hero{background:var(--blue);color:#fff;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:28px 28px}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end}
+.lede{font-size:18px;max-width:34em;color:#dfe6ff;margin-top:18px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.trial{font-size:14px;color:#c9d4ff;margin-top:12px}
+.sheet{margin-top:40px;display:grid;grid-template-columns:minmax(0,1fr) 300px;border:1.5px solid rgba(255,255,255,.6);border-radius:6px;overflow:hidden}
+.plan{position:relative;min-height:380px;background:rgba(6,24,60,.35)}
+.plan svg{position:absolute;inset:0;width:100%;height:100%}
+.block{background:#fff;color:#0f1420;display:flex;flex-direction:column;border-left:1.5px solid rgba(255,255,255,.6)}
+.block .hd{background:#0f1420;color:#fff;padding:12px 16px;font:700 15px Archivo,sans-serif}
+.block .q{padding:14px 16px;border-bottom:1px solid #e3e6ee;font-size:15px}
+.block .q b{display:block;font-size:13px;color:#5b6478;font-weight:500;margin-bottom:2px}
+.rows{padding:6px 16px 10px;flex:1}
+.row{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px dashed #e3e6ee;font-size:15px}
+.row i{width:14px;height:14px;border-radius:3px}
+.row span:last-child{font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tb{display:grid;grid-template-columns:1fr 1fr;font-size:13px;border-top:1.5px solid #0f1420}
+.tb div{padding:8px 16px;border-right:1px solid #e3e6ee}
+.tb div:last-child{border-right:0}
+.tb b{display:block;font-weight:600;font-size:14px}
+.note{font-size:13px;color:#c9d4ff;margin-top:10px}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:48px;align-items:start}
+.intro p{color:var(--soft);font-size:17px}
+.intro p+p{margin-top:14px}
+.feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:44px}
+.feat{background:var(--bg);padding:26px 24px}
+.feat svg{width:40px;height:40px;margin-bottom:14px}
+.feat p{color:var(--soft);margin-top:8px;font-size:15.5px}
+.soon{display:inline-block;font-size:13px;font-weight:600;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:2px;font-family:Inter,sans-serif;letter-spacing:0}
+.trades{background:var(--panel)}
+.tradegrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:48px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:10px 14px;font-weight:600}
+.chip small{display:block;font-weight:400;color:var(--soft);font-size:14px}
+.trades p{color:var(--soft);margin-top:14px;font-size:17px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:40px}
+.step{border-top:4px solid var(--blue);padding-top:18px}
+:root[data-theme=dark] .step{border-color:#5b7bff}
+.step p{color:var(--soft);margin-top:8px}
+.step em{font-style:normal;font:800 15px Archivo,sans-serif;color:var(--red);display:block;margin-bottom:6px}
+.price{background:var(--blue);color:#fff}
+.pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.price p{color:#dfe6ff;font-size:17px;margin-top:14px}
+.card{background:#fff;color:#0f1420;border-radius:8px;padding:28px;border-top:8px solid var(--hv)}
+.card ul{list-style:none;padding:0;margin:16px 0 22px}
+.card li{padding:9px 0 9px 28px;border-bottom:1px solid #e3e6ee;position:relative}
+.card li::before{content:"";position:absolute;left:2px;top:15px;width:12px;height:7px;border-left:2.5px solid var(--blue);border-bottom:2.5px solid var(--blue);transform:rotate(-45deg)}
+.big{font:800 clamp(38px,5vw,52px) Archivo,sans-serif;letter-spacing:-.02em;line-height:1}
+.card .sub{color:#4a5368;margin-top:6px}
+.founder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:48px;align-items:start}
+.founder p{color:var(--soft);font-size:17px}
+.founder p+p{margin-top:14px}
+.faq details{border-bottom:1px solid var(--line);padding:4px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:17px;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px;align-items:center}
+.faq summary::after{content:"+";font:700 22px Archivo,sans-serif;color:var(--red)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--soft);padding-bottom:16px;max-width:60em}
+.faqgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:48px}
+.end{background:var(--hv);color:#0f1420;text-align:left}
+.endgrid{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.end .btn{background:#0f1420;color:#fff}
+.end p{margin-top:10px;font-size:17px}
+footer{background:#0f1420;color:#c3cad9;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
+footer b{color:#fff;display:block;margin-bottom:8px}
+footer a{display:block;text-decoration:none;padding:3px 0}
+footer a:hover{color:#fff;text-decoration:underline}
+.legal{border-top:1px solid #273049;margin-top:32px;padding-top:18px;font-size:14px}
+@media(max-width:900px){.sheet{grid-template-columns:minmax(0,1fr)}.block{border-left:0;border-top:1.5px solid rgba(255,255,255,.6)}.feats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.hero .top,.intro,.tradegrid,.pgrid,.founder,.faqgrid{grid-template-columns:minmax(0,1fr);gap:24px}.links{display:none}nav .btn{margin-left:auto}.steps{grid-template-columns:minmax(0,1fr)}.plan{min-height:280px}footer .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}footer .wrap>div:first-child{grid-column:1/-1}}
+@media(max-width:520px){.feats{grid-template-columns:minmax(0,1fr)}.cta .btn{flex:1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.pulse{animation:none!important}}
+@keyframes pulse{0%{r:9;opacity:.7}100%{r:22;opacity:0}}
+.pulse{animation:pulse 1.8s ease-out infinite}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Site Agent home">
+      <img src="data:image/jpeg;base64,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" width="34" height="34" alt="" style="border-radius:7px;display:block">
+      Site Agent
+    </a>
+    <div class="links">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a class="btn go" href="https://site-agent-app.expo.app">Start free trial</a>
+  </div>
+</nav>
+
+<header class="hero band" id="top">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Your RAMS, quotes and takeoffs, sorted from site.</h1>
+        <p class="lede">Site Agent is the AI assistant built for contracts managers, PMs and site teams. Talk to it on the walk round, mark up drawings, price the job and send the paperwork before you're back at the van.</p>
+      </div>
+      <div>
+        <div class="cta">
+          <a class="btn go" href="https://site-agent-app.expo.app">Start your 14-day free trial</a>
+          <a class="btn ghost" href="#features">See what it does</a>
+        </div>
+        <p class="trial">Works on your phone, tablet and laptop. Try it free for 14 days.</p>
+      </div>
+    </div>
+
+    <div class="sheet" aria-label="Example: a drawing takeoff in Site Agent">
+      <div class="plan">
+        <svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+          <g fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1">
+            <path d="M60 60H740V340H60Z"/>
+            <path d="M60 200H300M300 60V340M520 60V220M520 220H740M300 260H520"/>
+          </g>
+          <g stroke-linecap="square" stroke-width="7" fill="none">
+            <path d="M60 60H740" stroke="#fbbf3c"/>
+            <path d="M60 340H740M60 60V340M740 60V340" stroke="#fbbf3c"/>
+            <path d="M60 200H270M300 60V170M300 230V340" stroke="#4ee0b5"/>
+            <path d="M520 60V180M550 220H740M300 260H480" stroke="#ff8a7a"/>
+          </g>
+          <g stroke="#fff" stroke-width="2" fill="none">
+            <path d="M270 200A30 30 0 0 1 300 170"/><path d="M300 230A30 30 0 0 1 330 200" opacity="0"/>
+            <path d="M300 230A30 30 0 0 0 270 200"/>
+            <path d="M520 180A40 40 0 0 1 560 220" /><path d="M480 260A40 40 0 0 1 520 300"/>
+          </g>
+          <g fill="#fff" opacity=".55">
+            <circle cx="160" cy="130" r="2.5"/><circle cx="410" cy="160" r="2.5"/><circle cx="630" cy="140" r="2.5"/><circle cx="180" cy="270" r="2.5"/><circle cx="630" cy="290" r="2.5"/><circle cx="410" cy="300" r="2.5"/>
+          </g>
+          <g>
+            <circle cx="410" cy="120" r="9" fill="#e23d28" class="pulse"/>
+            <circle cx="410" cy="120" r="10" fill="#e23d28" stroke="#fff" stroke-width="3"/>
+            <circle cx="160" cy="280" r="10" fill="#e23d28" stroke="#fff" stroke-width="3"/>
+            <circle cx="650" cy="285" r="10" fill="#e23d28" stroke="#fff" stroke-width="3"/>
+          </g>
+        </svg>
+      </div>
+      <aside class="block">
+        <div class="hd">Takeoff: Ground floor GA</div>
+        <p class="q"><b>You said</b>"Wall type 1, how many linear metres? Height's 2.7."</p>
+        <div class="rows">
+          <div class="row"><i style="background:#fbbf3c"></i><span>WT1 block</span><span>48.6 lm</span></div>
+          <div class="row"><i style="background:#4ee0b5"></i><span>WT2 stud &amp; board</span><span>21.4 lm</span></div>
+          <div class="row"><i style="background:#ff8a7a"></i><span>WT3 plasterboard</span><span>18.2 lm</span></div>
+          <div class="row"><i style="background:#e23d28;border-radius:50%"></i><span>Site pins with photos</span><span>3</span></div>
+          <div class="row"><i style="background:#fff;border:2px solid #0f1420"></i><span>Doors</span><span>4</span></div>
+        </div>
+        <div class="tb"><div><b>131.2 m²</b>WT1 area</div><div><b>Rev C</b>Drawing</div></div>
+      </aside>
+    </div>
+    <p class="note">Example takeoff on a sample drawing.</p>
+  </div>
+</header>
+
+<section class="band" id="features">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Everything you do between the site and the office, in one place.</h2>
+      <div>
+        <p>Most of the job isn't the build. It's the RAMS, the cost to complete, the quote, the programme and chasing photos off your phone into a report.</p>
+        <p>Site Agent keeps every job in its own folder with your drawings, templates and notes, and does the heavy lifting when you ask it to.</p>
+      </div>
+    </div>
+    <div class="feats">
+      <div class="feat">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="4" width="28" height="32" rx="3" fill="#17478a"/><path d="M12 13h16M12 19h16M12 25h10" stroke="#fff" stroke-width="2.4"/><circle cx="30" cy="31" r="7" fill="#fbbf3c"/><path d="M27 31l2 2 4-4" stroke="#0f1420" stroke-width="2" fill="none"/></svg>
+        <h3>RAMS and COSHH</h3>
+        <p>Describe the job and it drafts your RAMS and COSHH on your own templates, ready to check, sign and send.</p>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="8" width="32" height="26" rx="3" fill="#17478a"/><path d="M4 16h32M14 16v18M24 16v18" stroke="#fff" stroke-width="2"/><rect x="26" y="4" width="10" height="10" rx="2" fill="#fbbf3c"/></svg>
+        <h3>Quotes and cost to complete</h3>
+        <p>Load subbie prices and materials into your pricing matrix, set your margin and turn it into a clean client quote.</p>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="4" width="32" height="32" rx="3" fill="#17478a"/><path d="M8 12h24M8 12v20h24M20 12v12" stroke="#fbbf3c" stroke-width="3"/><circle cx="28" cy="24" r="4" fill="#e23d28" stroke="#fff" stroke-width="2"/></svg>
+        <h3>Drawing takeoffs by voice</h3>
+        <p>Upload a drawing and ask it out loud. Linear metres per wall type, areas from your height, and a door count.</p>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="10" width="32" height="24" rx="4" fill="#17478a"/><rect x="14" y="6" width="12" height="6" rx="2" fill="#17478a"/><circle cx="20" cy="22" r="7" fill="#fff"/><circle cx="20" cy="22" r="4" fill="#e23d28"/></svg>
+        <h3>Site reports with photos</h3>
+        <p>Walk the site, take photos and flag issues or items to price as you go. It builds the report for you.</p>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 10a3 3 0 0 1 3-3h9l4 4h13a3 3 0 0 1 3 3v17a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3Z" fill="#17478a"/><path d="M11 22h18M11 27h12" stroke="#fbbf3c" stroke-width="2.6"/></svg>
+        <h3>A folder for every job</h3>
+        <p>Drawings, marked-up PDFs, pins with photos and notes, programmes and paperwork, all kept together per project.</p>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="#17478a"/><path d="M13 22c2 4 12 4 14 0" stroke="#fff" stroke-width="2.4" fill="none"/><circle cx="14" cy="15" r="2.4" fill="#fbbf3c"/><circle cx="26" cy="15" r="2.4" fill="#fbbf3c"/></svg>
+        <h3>Ask it anything</h3>
+        <p>A general AI mode for everything else: emails, RFIs, programmes, regs questions. Type it or just talk to it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band trades">
+  <div class="wrap tradegrid">
+    <div>
+      <h2>Built for the people who run the jobs.</h2>
+      <p>Whether you're managing a portfolio of FM works or running one package on a live site, Site Agent fits how you already work.</p>
+    </div>
+    <div class="chips">
+      <div class="chip">Contracts managers<small>Pricing, programmes, client paperwork</small></div>
+      <div class="chip">Project managers<small>Reports, RFIs, site records</small></div>
+      <div class="chip">Facilities management<small>Reactive and planned works</small></div>
+      <div class="chip">Main contractors<small>Teams of any size</small></div>
+      <div class="chip">Fire stopping<small>Surveys, photos, pricing</small></div>
+      <div class="chip">Dry lining<small>Wall type takeoffs</small></div>
+      <div class="chip">Mechanical &amp; electrical<small>RAMS, quotes, reports</small></div>
+      <div class="chip">QA and golden thread <span class="soon">Coming soon</span><small>Records that stand up</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <h2>Up and running in a few minutes.</h2>
+    <div class="steps">
+      <div class="step"><em>Sign up</em><h3>Start your free trial</h3><p>Open Site Agent on your phone or laptop and create your account. You get 14 days to use everything.</p></div>
+      <div class="step"><em>Set up</em><h3>Add your jobs and templates</h3><p>Upload your drawings, pricing matrix, quote and RAMS templates so everything comes out in your format.</p></div>
+      <div class="step"><em>Get going</em><h3>Ask, mark up and send</h3><p>Talk to it on site, take your photos, and let it draft the takeoffs, reports and paperwork for you to check.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band price" id="pricing">
+  <div class="wrap pgrid">
+    <div>
+      <h2>Simple pricing for one person or a whole team.</h2>
+      <p>Pay for yourself, or put your team on a plan priced by the number of users. Every plan starts with a 14-day free trial, and you can cancel before it ends.</p>
+    </div>
+    <div class="card">
+      <div class="big">14 days free</div>
+      <p class="sub">Then a monthly subscription. Team plans are banded by user numbers.</p>
+      <ul>
+        <li>Every feature included during the trial</li>
+        <li>Use it on phone, tablet and desktop</li>
+        <li>Secure card payments through Stripe</li>
+        <li>Team bands for bigger firms</li>
+      </ul>
+      <a class="btn go" href="https://site-agent-app.expo.app" style="width:100%">Start free trial</a>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap founder">
+    <h2>Made by someone who's done the job.</h2>
+    <div>
+      <p>Site Agent was built by a senior contracts manager working in facilities management, who spent too many evenings typing up RAMS, pricing cost to completes and turning site photos into reports.</p>
+      <p>Every feature comes from a real job: wall type takeoffs for dry lining packages, site walk-rounds that need pricing, and paperwork that has to go out on the client's template. If something would make your week easier, get in touch and it'll go on the list.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band faq" id="faq" style="padding-top:0">
+  <div class="wrap faqgrid">
+    <h2>Questions</h2>
+    <div>
+      <details><summary>Do I need to download anything?</summary><p>No. Site Agent runs in your browser on your phone, tablet or laptop. On your phone you can add it to your home screen so it opens like an app. App Store and Google Play versions are on the way.</p></details>
+      <details><summary>Can it use my company's templates?</summary><p>Yes. Upload your own pricing matrix, quote template and RAMS templates, and Site Agent will work to them.</p></details>
+      <details><summary>How does the free trial work?</summary><p>You get 14 days with everything included. If you don't carry on, your trial simply ends and you won't be charged.</p></details>
+      <details><summary>Is it just for big contractors?</summary><p>No. It works for a single contracts manager, a small specialist firm or a larger team. Team plans are priced by the number of users.</p></details>
+      <details><summary>Is my data safe?</summary><p>Your account and job files are stored securely, and payments are handled by Stripe. Your files are only visible to you and the people on your team.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band end">
+  <div class="wrap endgrid">
+    <div>
+      <h2>Take the paperwork off your plate.</h2>
+      <p>Try Site Agent free for 14 days on your next job.</p>
+    </div>
+    <a class="btn" href="https://site-agent-app.expo.app">Start free trial</a>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <img src="data:image/jpeg;base64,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" width="48" height="48" alt="Site Agent logo" style="border-radius:9px;margin-bottom:10px">
+      <b>Site Agent</b>
+      <p>The AI assistant for contracts managers, PMs and site teams.</p>
+      <p style="margin-top:8px">siteagents.co.uk</p>
+    </div>
+    <div>
+      <b>Product</b>
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div>
+      <b>Get started</b>
+      <a href="https://site-agent-app.expo.app">Start free trial</a>
+      <a href="https://site-agent-app.expo.app">Log in</a>
+    </div>
+  </div>
+  <div class="wrap legal">© 2026 Site Agent. All rights reserved.</div>
+</footer>
+</body>
+</html>
