@@ -169,9 +169,9 @@ input[type=range]{width:100%;accent-color:var(--blue);height:32px}
 .card p{color:var(--soft);margin-top:8px;font-size:15.5px}
 .soon{display:inline-block;font-size:12px;font-weight:700;background:var(--gold);color:#0e1525;border-radius:999px;padding:2px 9px;margin-left:6px;vertical-align:3px;font-family:Inter,sans-serif;letter-spacing:0}
 .demo{background:var(--panel)}
-.vgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:48px;align-items:center}
+.vgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:center}
 .vgrid p{color:var(--soft);font-size:18px;margin-top:14px}
-.vid{position:relative;width:100%;aspect-ratio:9/16;border-radius:28px;overflow:hidden;background:#0e1525;border:10px solid #0e1525;box-shadow:0 30px 60px rgba(14,47,96,.3)}
+.vid{position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#0e1525;box-shadow:0 30px 60px rgba(14,47,96,.3)}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;counter-reset:s}
 .step{border-top:4px solid var(--blue);padding-top:18px}
@@ -210,7 +210,7 @@ footer a:hover{color:#fff;text-decoration:underline}
 .rv{transition:transform .7s cubic-bezier(.2,.7,.2,1),opacity .7s}
 .js .rv:not(.in){transform:translateY(28px);opacity:.001}
 @media(max-width:980px){.sheet{grid-template-columns:minmax(0,1fr)}.walk,.gen{grid-template-columns:minmax(0,1fr)}.feats{grid-template-columns:repeat(2,minmax(0,1fr))}.links{display:none}nav .btn{margin-left:auto}}
-@media(max-width:760px){.htop,.sec-head,.vgrid,.pgrid,.faqgrid{grid-template-columns:minmax(0,1fr);gap:22px}.steps{grid-template-columns:minmax(0,1fr)}.plan{min-height:320px}.scene{min-height:380px}.vid{max-width:320px;margin:0 auto}footer .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}footer .wrap>div:first-child{grid-column:1/-1}.mic{right:12px;left:12px;top:12px}.mic span{font-size:14px}}
+@media(max-width:760px){.htop,.sec-head,.vgrid,.pgrid,.faqgrid{grid-template-columns:minmax(0,1fr);gap:22px}.steps{grid-template-columns:minmax(0,1fr)}.plan{min-height:320px}.scene{min-height:380px}footer .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}footer .wrap>div:first-child{grid-column:1/-1}.mic{right:12px;left:12px;top:12px}.mic span{font-size:14px}}
 @media(max-width:520px){.feats{grid-template-columns:minmax(0,1fr)}.cta .btn{flex:1 1 100%}.plan svg{top:64px;height:calc(100% - 64px)}.opts{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.track,.mic i::after,.caret{animation:none}.draw{animation:none;stroke-dashoffset:0}.js .rv:not(.in){transform:none;opacity:1}.rv,.card,.btn{transition:none}}
 :root{--floor:light-dark(#e6ecf5,#16233f);--gline:light-dark(#cfd8e6,#22304d)}
@@ -575,7 +575,7 @@ footer a:hover{color:#fff;text-decoration:underline}
       <span class="kick">Walkthrough</span>
       <h2>See Site Agent in action.</h2>
       <p>A quick look at what Site Agent does and how it fits into your day, from site to office.</p>
-      <div class="cta"><a class="btn go" href="https://site-agent-app.expo.app">Try it free for 14 days</a></div>
+      <div class="cta"><a class="btn go" href="https://site-agent-app.expo.app">Try it free for 14 days</a><a class="btn ghost2" href="https://youtu.be/rNbTLgO-1H8">Watch on YouTube</a></div>
     </div>
     <div class="vid rv">
       <iframe src="https://www.youtube-nocookie.com/embed/rNbTLgO-1H8?rel=0&amp;modestbranding=1&amp;playsinline=1" title="Site Agent walkthrough video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
