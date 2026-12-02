@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Site Agent</title>
+<script>
+(function(){
+  var p = decodeURIComponent(location.pathname).toLowerCase();
+  p = p.replace(/[\s.,!?)\]'"]+$/, "").replace(/\/+$/, "").replace(/\.html$/, "");
+  var known = {
+    "/websites": "/websites",
+    "/website": "/websites",
+    "/web": "/websites",
+    "/sites": "/websites",
+    "/revival-privacy": "/revival-privacy.html",
+    "/privacy": "/revival-privacy.html"
+  };
+  var dest = known[p];
+  if (!dest && p.indexOf("web") !== -1) dest = "/websites";
+  location.replace(dest || "/");
+})();
+</script>
+<style>body{font-family:-apple-system,system-ui,sans-serif;background:#0a2148;color:#fff;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center}a{color:#fbbf3c}</style>
+</head>
+<body>
+<p>Taking you to Site Agent… <a href="/">Click here</a> if nothing happens.</p>
+</body>
+</html>
